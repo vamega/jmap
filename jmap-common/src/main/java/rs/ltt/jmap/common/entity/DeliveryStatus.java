@@ -23,7 +23,7 @@ import lombok.Getter;
 @Getter
 public class DeliveryStatus {
 
-    private String deliveryStatus;
-    private Delivered delivered;
-    private Displayed displayed;
+    private final String deliveryStatus;
+    private final Delivered delivered;
+    private final Displayed displayed;
 }

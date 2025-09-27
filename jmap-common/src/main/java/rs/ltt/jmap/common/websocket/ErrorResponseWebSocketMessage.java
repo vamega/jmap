@@ -21,8 +21,8 @@ import rs.ltt.jmap.common.ErrorResponse;
 
 public class ErrorResponseWebSocketMessage extends AbstractApiWebSocketMessage {
 
-    private ErrorResponse response;
-    private String requestId;
+    private final ErrorResponse response;
+    private final String requestId;
 
     @Builder
     public ErrorResponseWebSocketMessage(String requestId, final ErrorResponse response) {

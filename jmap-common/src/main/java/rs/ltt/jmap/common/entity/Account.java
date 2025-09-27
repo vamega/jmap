@@ -27,13 +27,13 @@ import rs.ltt.jmap.common.util.Property;
 @Builder
 @Getter
 public class Account {
-    private String name;
-    private Boolean isPersonal;
-    private Boolean isReadOnly;
+    private final String name;
+    private final Boolean isPersonal;
+    private final Boolean isReadOnly;
 
     // TODO @Singular annotation doesn’t seem to compile. Maybe report with lombok?
     @Getter(AccessLevel.NONE)
-    private Map<Class<? extends AccountCapability>, AccountCapability> accountCapabilities;
+    private final Map<Class<? extends AccountCapability>, AccountCapability> accountCapabilities;
 
     public boolean isPersonal() {
         return Property.expected(isPersonal);

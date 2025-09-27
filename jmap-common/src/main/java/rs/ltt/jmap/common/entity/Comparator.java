@@ -22,11 +22,11 @@ import rs.ltt.jmap.common.util.QueryStringUtils;
 
 public class Comparator implements QueryString {
 
-    private String property;
+    private final String property;
 
-    private Boolean isAscending;
+    private final Boolean isAscending;
 
-    private String collation;
+    private final String collation;
 
     public Comparator(String property, Boolean isAscending) {
         this(property, isAscending, null);

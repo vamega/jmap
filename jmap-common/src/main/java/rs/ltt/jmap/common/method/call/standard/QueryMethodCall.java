@@ -26,21 +26,21 @@ import rs.ltt.jmap.common.method.MethodCall;
 @Getter
 public abstract class QueryMethodCall<T extends AbstractIdentifiableEntity> implements MethodCall {
 
-    @NonNull private String accountId;
+    @NonNull private final String accountId;
 
-    private Filter<T> filter;
+    private final Filter<T> filter;
 
-    private Comparator[] sort;
+    private final Comparator[] sort;
 
-    private Long position;
+    private final Long position;
 
-    private String anchor;
+    private final String anchor;
 
-    private Long anchorOffset;
+    private final Long anchorOffset;
 
-    private Long limit;
+    private final Long limit;
 
-    private Boolean calculateTotal;
+    private final Boolean calculateTotal;
 
     public QueryMethodCall(
             @NonNull String accountId,

@@ -26,12 +26,12 @@ import rs.ltt.jmap.common.method.MethodResponse;
 public abstract class GetMethodResponse<T extends AbstractIdentifiableEntity>
         implements MethodResponse {
 
-    protected String accountId;
-    protected String state;
+    protected final String accountId;
+    protected final String state;
 
-    protected String[] notFound;
+    protected final String[] notFound;
 
-    protected T[] list;
+    protected final T[] list;
 
     public GetMethodResponse(String accountId, String state, String[] notFound, T[] list) {
         this.accountId = accountId;

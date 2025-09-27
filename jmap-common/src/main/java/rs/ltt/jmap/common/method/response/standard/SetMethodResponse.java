@@ -27,15 +27,15 @@ import rs.ltt.jmap.common.method.MethodResponse;
 public abstract class SetMethodResponse<T extends AbstractIdentifiableEntity>
         implements MethodResponse {
 
-    private String accountId;
-    private String oldState;
-    private String newState;
-    private Map<String, T> created;
-    private Map<String, T> updated;
-    private String[] destroyed;
-    private Map<String, SetError> notCreated;
-    private Map<String, SetError> notUpdated;
-    private Map<String, SetError> notDestroyed;
+    private final String accountId;
+    private final String oldState;
+    private final String newState;
+    private final Map<String, T> created;
+    private final Map<String, T> updated;
+    private final String[] destroyed;
+    private final Map<String, SetError> notCreated;
+    private final Map<String, SetError> notUpdated;
+    private final Map<String, SetError> notDestroyed;
 
     public SetMethodResponse(
             String accountId,

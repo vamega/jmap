@@ -24,8 +24,8 @@ import rs.ltt.jmap.common.Response;
 @Getter
 public class ResponseWebSocketMessage extends AbstractApiWebSocketMessage {
 
-    private Response response;
-    private String requestId;
+    private final Response response;
+    private final String requestId;
 
     @Builder
     public ResponseWebSocketMessage(final String requestId, Response response) {

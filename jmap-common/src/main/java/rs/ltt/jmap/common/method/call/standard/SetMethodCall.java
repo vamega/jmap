@@ -28,18 +28,18 @@ import rs.ltt.jmap.common.method.MethodCall;
 @Getter
 public abstract class SetMethodCall<T extends AbstractIdentifiableEntity> implements MethodCall {
 
-    @NonNull private String accountId;
+    @NonNull private final String accountId;
 
-    private String ifInState;
+    private final String ifInState;
 
-    private Map<String, T> create;
+    private final Map<String, T> create;
 
-    private Map<String, Map<String, Object>> update;
+    private final Map<String, Map<String, Object>> update;
 
-    private String[] destroy;
+    private final String[] destroy;
 
     @SerializedName("#destroy")
-    private Request.Invocation.ResultReference destroyReference;
+    private final Request.Invocation.ResultReference destroyReference;
 
     public SetMethodCall(
             @NonNull String accountId,

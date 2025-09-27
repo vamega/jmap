@@ -27,11 +27,11 @@ import rs.ltt.jmap.common.method.call.standard.GetMethodCall;
 @Getter
 public class GetEmailMethodCall extends GetMethodCall<Email> {
 
-    private String[] bodyProperties;
-    private Boolean fetchTextBodyValues;
-    private Boolean fetchHTMLBodyValues;
-    private Boolean fetchAllBodyValues;
-    private Long maxBodyValueBytes;
+    private final String[] bodyProperties;
+    private final Boolean fetchTextBodyValues;
+    private final Boolean fetchHTMLBodyValues;
+    private final Boolean fetchAllBodyValues;
+    private final Long maxBodyValueBytes;
 
     @Builder
     public GetEmailMethodCall(

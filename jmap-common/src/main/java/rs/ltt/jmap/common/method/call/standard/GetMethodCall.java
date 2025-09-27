@@ -27,14 +27,14 @@ import rs.ltt.jmap.common.method.MethodCall;
 @Getter
 public abstract class GetMethodCall<T extends AbstractIdentifiableEntity> implements MethodCall {
 
-    private String accountId;
+    private final String accountId;
 
-    private String[] ids;
+    private final String[] ids;
 
-    protected String[] properties;
+    protected final String[] properties;
 
     @SerializedName("#ids")
-    private Request.Invocation.ResultReference idsReference;
+    private final Request.Invocation.ResultReference idsReference;
 
     public GetMethodCall(
             @NonNull String accountId,

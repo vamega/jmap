@@ -25,7 +25,7 @@ import lombok.Singular;
 @Getter
 public class Address {
 
-    private String email;
+    private final String email;
 
-    @Singular private Map<String, Object> parameters;
+    @Singular private final Map<String, Object> parameters;
 }

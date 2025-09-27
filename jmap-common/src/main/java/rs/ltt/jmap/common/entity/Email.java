@@ -40,73 +40,73 @@ public class Email extends AbstractIdentifiableEntity
 
     // Metadata
 
-    private String blobId;
+    private final String blobId;
 
-    private String threadId;
+    private final String threadId;
 
-    private Map<String, Boolean> mailboxIds;
+    private final Map<String, Boolean> mailboxIds;
 
-    private Map<String, Boolean> keywords;
+    private final Map<String, Boolean> keywords;
 
-    private Long size;
+    private final Long size;
 
-    private Instant receivedAt;
+    private final Instant receivedAt;
 
     // Header
-    private List<EmailHeader> headers;
+    private final List<EmailHeader> headers;
 
     // The following convenience properties are also specified for the Email object:
-    private List<String> messageId;
+    private final List<String> messageId;
 
-    private List<String> inReplyTo;
+    private final List<String> inReplyTo;
 
-    private List<String> references;
+    private final List<String> references;
 
-    private List<EmailAddress> sender;
+    private final List<EmailAddress> sender;
 
-    private List<EmailAddress> from;
+    private final List<EmailAddress> from;
 
-    private List<EmailAddress> to;
+    private final List<EmailAddress> to;
 
-    private List<EmailAddress> cc;
+    private final List<EmailAddress> cc;
 
-    private List<EmailAddress> bcc;
+    private final List<EmailAddress> bcc;
 
-    private List<EmailAddress> replyTo;
+    private final List<EmailAddress> replyTo;
 
-    private String subject;
+    private final String subject;
 
-    private OffsetDateTime sentAt;
+    private final OffsetDateTime sentAt;
 
     // The following properties are not directly specified by JMAP but are provided by the library
     // for your convenience
     @SerializedName(Property.USER_AGENT)
-    private String userAgent;
+    private final String userAgent;
 
     @SerializedName(Property.AUTOCRYPT)
-    private List<String> autocrypt;
+    private final List<String> autocrypt;
 
     @SerializedName(Property.AUTOCRYPT_DRAFT_STATE)
-    private String autocryptDraftState;
+    private final String autocryptDraftState;
 
     @SerializedName(Property.AUTOCRYPT_SETUP_MESSAGE)
-    private String autocryptSetupMessage;
+    private final String autocryptSetupMessage;
 
     // body data
 
-    private EmailBodyPart bodyStructure;
+    private final EmailBodyPart bodyStructure;
 
-    private Map<String, EmailBodyValue> bodyValues;
+    private final Map<String, EmailBodyValue> bodyValues;
 
-    private List<EmailBodyPart> textBody;
+    private final List<EmailBodyPart> textBody;
 
-    private List<EmailBodyPart> htmlBody;
+    private final List<EmailBodyPart> htmlBody;
 
-    private List<EmailBodyPart> attachments;
+    private final List<EmailBodyPart> attachments;
 
-    private Boolean hasAttachment;
+    private final Boolean hasAttachment;
 
-    private String preview;
+    private final String preview;
 
     @Builder(toBuilder = true)
     public Email(

@@ -24,8 +24,8 @@ import rs.ltt.jmap.common.Request;
 @Getter
 public class RequestWebSocketMessage extends AbstractApiWebSocketMessage {
 
-    private Request request;
-    private String id;
+    private final Request request;
+    private final String id;
 
     @Builder
     public RequestWebSocketMessage(final String id, final Request request) {

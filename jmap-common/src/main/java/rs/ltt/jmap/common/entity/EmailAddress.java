@@ -24,8 +24,8 @@ import lombok.Getter;
 @Builder
 @Getter
 public class EmailAddress {
-    private String name;
-    private String email;
+    private final String name;
+    private final String email;
 
     @Override
     public String toString() {
